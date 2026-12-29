@@ -80,6 +80,21 @@ python3 port_scanner.py --help
 
 Scan only systems you own or have written permission to test. Unauthorized scanning may be illegal.
 
+
+## Example output
+
+```text
+Scanning 1 host(s), 1024 port(s) each...
+
+127.0.0.1
+     22/tcp  open  ssh
+    135/tcp  open  epmap
+    445/tcp  open  microsoft-ds
+
+Done. 1 host(s) with open ports.
+```
+
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
